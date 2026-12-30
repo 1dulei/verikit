@@ -1,0 +1,13 @@
+# VeriKit — Zero-Custody Open-Source Verification Suite
+
+- Live Portal: https://1dulei.github.io/verikit/
+- GitHub Repository: https://github.com/1dulei/verikit
+- Funding Manifest (fundingjson.org v1.1.0): https://1dulei.github.io/verikit/funding.json
+- Maintainer: Lei Du (https://1dulei.github.io/ · duzi18810007664@gmail.com)
+- License: MIT
+
+## Modules
+- ProofMRR: https://1dulei.github.io/proofmrr/ (111 indie projects, client-side browser CORS revenue audit, 6/6 anti-wash test suites)
+- Guardrail Runner Kit: https://1dulei.github.io/guardrail-runner-kit/ (18/18 passing boundary tests, interactive Token & Retry ROI simulator)
+- SpecGate & EvalGate: https://github.com/1dulei (14 static diff rules: 4/4 seed, 5/8 = 0.75 hard; 11 unit-tested LLM red-team checks)
+- Solana Launchpad Autopsy: https://solana-launchpad-autopsy.vercel.app (6 Solana launchpads 24h/7d/30d cohort mortality & authority forensics)

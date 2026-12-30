@@ -1,0 +1,23 @@
+{
+  "name": "verikit",
+  "version": "1.0.0",
+  "description": "VeriKit — Zero-custody local verification CLI & open-source portal for indie software builders (ProofMRR + Guardrail Runner + SpecGate + EvalGate).",
+  "type": "module",
+  "bin": {
+    "verikit": "./verikit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test-verikit.mjs",
+    "demo": "node verikit.mjs --demo",
+    "check:funding": "node verikit.mjs --manifest-check funding.json"
+  },
+  "keywords": [
+    "verification",
+    "open-source",
+    "zero-custody",
+    "qa",
+    "funding-json",
+    "ai-safety"
+  ],
+  "license": "MIT"
+}

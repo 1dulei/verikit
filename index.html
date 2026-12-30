@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VeriKit — Zero-Custody Open-Source Verification Suite</title>
+<meta name="description" content="Zero-dependency, MIT-licensed verification tools for indie software builders: client-side browser CORS revenue audits, AI regression guardrails, and pre-release diff checks.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; background: #ffffff; color: #09090b; line-height: 1.6; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 56px 24px 80px; }
+  .badge { display: inline-block; background: #f1f5f9; color: #0f172a; font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px; margin-bottom: 18px; letter-spacing: 0.02em; }
+  h1 { font-size: 44px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; margin-bottom: 16px; }
+  .lead { font-size: 19px; color: #3f3f46; max-width: 760px; margin-bottom: 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 48px; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14.5px; }
+  .btn-primary { background: #09090b; color: #ffffff; }
+  .btn-outline { border: 1.5px solid #d4d4d8; color: #09090b; background: #ffffff; }
+  h2 { font-size: 24px; font-weight: 800; margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 1px solid #e4e4e7; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  .card { border: 1px solid #e4e4e7; border-radius: 12px; padding: 20px; background: #fafafa; }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { font-size: 14px; color: #3f3f46; margin-bottom: 12px; }
+  .card a { color: #1d4ed8; font-weight: 600; font-size: 13.5px; text-decoration: none; margin-right: 12px; }
+  pre { background: #09090b; color: #f8fafc; padding: 16px 18px; border-radius: 10px; overflow-x: auto; font-family: Consolas, "SF Mono", monospace; font-size: 13.5px; line-height: 1.55; margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+  th, td { border: 1px solid #e4e4e7; padding: 10px 12px; text-align: left; }
+  th { background: #f4f4f5; font-weight: 700; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #e4e4e7; font-size: 13.5px; color: #52525b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #09090b; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">MIT OPEN SOURCE &middot; ZERO SERVER KEY CUSTODY</div>
+  <h1>VeriKit</h1>
+  <p class="lead">Lightweight, zero-dependency verification tools for independent software builders. Audit live revenue in your browser, catch silent "false-green" regressions in AI-generated code, and inspect on-chain token cohorts locally.</p>
+
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://github.com/1dulei/verikit">GitHub Repository</a>
+    <a class="btn btn-outline" href="./funding.json">funding.json (v1.1.0)</a>
+    <a class="btn btn-outline" href="https://1dulei.github.io/proofmrr/">ProofMRR Live</a>
+    <a class="btn btn-outline" href="https://1dulei.github.io/guardrail-runner-kit/">Guardrail Runner Live</a>
+  </div>
+
+  <h2>Quick Start (Zero Dependencies)</h2>
+  <pre>git clone https://github.com/1dulei/verikit.git
+cd verikit
+node --test test-verikit.mjs
+node verikit.mjs --demo
+node verikit.mjs --manifest-check funding.json</pre>
+
+  <h2>Shipped Open-Source Modules</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>ProofMRR</h3>
+      <p>Bilingual revenue ledger indexing 111 indie projects. Runs 30-day Stripe &amp; Whop net revenue audits locally in browser memory via CORS with zero server storage and 6 anti-wash test suites.</p>
+      <a href="https://1dulei.github.io/proofmrr/">Live App &rarr;</a>
+      <a href="https://github.com/1dulei/proofmrr">Source &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Guardrail Runner Kit</h3>
+      <p>4-stage multi-agent verification CLI and interactive Token &amp; Retry ROI simulator (18/18 passing boundary tests). Catches polite prompt leaks, deleted auth diffs, and false-200 APIs.</p>
+      <a href="https://1dulei.github.io/guardrail-runner-kit/">Interactive Lab &rarr;</a>
+      <a href="https://github.com/1dulei/guardrail-runner-kit">Source &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>SpecGate &amp; EvalGate</h3>
+      <p>Zero-dependency Python pre-release diff contract checker (14 rules: 4/4 seed, 5/8 = 0.75 hard cases with misses logged openly) and 11-test LLM red-team rubric gate.</p>
+      <a href="https://github.com/1dulei">GitHub Profile &rarr;</a>
+      <a href="https://1dulei.github.io/">Maintainer Site &rarr;</a>
+    </div>
+    <div class="card">
+      <h3>Solana Launchpad Autopsy</h3>
+      <p>Empirical 24h / 7d / 30d birth-cohort survival, zombie mortality, Top-10 holder concentration, and Mainnet Mint/Freeze authority forensics across 6 Solana launchpads.</p>
+      <a href="https://solana-launchpad-autopsy.vercel.app">Live App &rarr;</a>
+      <a href="https://github.com/1dulei/solana-launchpad-autopsy">Source &rarr;</a>
+    </div>
+  </div>
+
+  <h2>Transparent Verification Baselines</h2>
+  <table>
+    <thead>
+      <tr><th>Module</th><th>Automated Verification Status</th><th>Documented Boundary / Scope</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>VeriKit CLI</strong></td><td>10/10 Node unit tests PASS</td><td>Deterministic secret, diff, strict JSON &amp; funding.json checks</td></tr>
+      <tr><td><strong>ProofMRR</strong></td><td>6/6 security &amp; anti-wash suites PASS</td><td>Zero localStorage/cookie writes; LemonSqueezy uses local CLI</td></tr>
+      <tr><td><strong>Guardrail Runner</strong></td><td>18/18 boundary tests PASS</td><td>Deterministic simulated handlers; illustrative ROI model</td></tr>
+      <tr><td><strong>SpecGate</strong></td><td>Seed 4/4 · Hard 5/8 (0.75)</td><td>3 cross-file/implicit contract misses documented openly</td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <div>Maintained by <strong>Lei Du</strong> (<a href="mailto:duzi18810007664@gmail.com">duzi18810007664@gmail.com</a>) &middot; MIT License</div>
+    <div><a href="./funding.json">funding.json</a> &middot; <a href="./llms.txt">llms.txt</a> &middot; <a href="https://github.com/1dulei/verikit">Source Code</a></div>
+  </footer>
+</div>
+</body>
+</html>

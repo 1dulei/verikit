@@ -1,0 +1,129 @@
+{
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Lei Du",
+    "email": "duzi18810007664@gmail.com",
+    "description": "Independent open-source developer and multi-platform QA lead (6+ years experience) building zero-custody local verification tools, client-side financial audit engines, and pre-release regression guards for solo builders.",
+    "webpageUrl": {
+      "url": "https://1dulei.github.io/verikit/",
+      "wellKnown": ""
+    }
+  },
+  "projects": [
+    {
+      "guid": "verikit",
+      "name": "VeriKit",
+      "description": "Zero-dependency local verification CLI and open-source suite uniting diff security auditing, secret-leak guards, strict JSON contract checks, and client-side revenue verification without server-side key custody.",
+      "webpageUrl": {
+        "url": "https://1dulei.github.io/verikit/",
+        "wellKnown": ""
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/1dulei/verikit",
+        "wellKnown": "https://raw.githubusercontent.com/1dulei/verikit/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "security",
+        "testing",
+        "cli",
+        "open-source"
+      ]
+    },
+    {
+      "guid": "proofmrr",
+      "name": "ProofMRR",
+      "description": "Bilingual open-source revenue index auditing 30-day Stripe and Whop net revenue locally inside the user's browser via CORS with zero backend key custody and 6 automated anti-wash test suites.",
+      "webpageUrl": {
+        "url": "https://1dulei.github.io/proofmrr/",
+        "wellKnown": ""
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/1dulei/proofmrr",
+        "wellKnown": "https://raw.githubusercontent.com/1dulei/verikit/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "privacy",
+        "fintech",
+        "verification",
+        "web",
+        "open-source"
+      ]
+    },
+    {
+      "guid": "guardrail-runner-kit",
+      "name": "Guardrail Runner Kit",
+      "description": "Zero-dependency Node.js 4-stage verification and retry-cost ledger kit (18/18 passing tests) catching polite prompt leaks, deleted auth diffs, and false-200 API failures locally.",
+      "webpageUrl": {
+        "url": "https://1dulei.github.io/guardrail-runner-kit/",
+        "wellKnown": ""
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/1dulei/guardrail-runner-kit",
+        "wellKnown": "https://raw.githubusercontent.com/1dulei/verikit/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "ai",
+        "testing",
+        "security",
+        "nodejs",
+        "open-source"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "paypal",
+        "type": "payment-provider",
+        "address": "duzi18810007664@gmail.com",
+        "description": "Direct PayPal support for VeriKit open-source maintenance and live benchmark API costs."
+      },
+      {
+        "guid": "solana-usdc",
+        "type": "other",
+        "address": "Solana USDC: FbEP1bo1hy6ftR9DYHUn3C54dLZhkNrx54jwGHUQz1SH",
+        "description": "On-chain Solana Mainnet USDC/USDT address for open-source grants and sponsorships."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "floss-core-grant",
+        "status": "active",
+        "name": "Core Development & Live Benchmark Grant",
+        "description": "One-time annual grant covering unified CLI engineering, 40-case open AI regression benchmarks, live multi-model evaluation API credits, and security audit bounties.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "paypal",
+          "solana-usdc"
+        ]
+      },
+      {
+        "guid": "monthly-maintenance",
+        "status": "active",
+        "name": "Monthly Open-Source Maintenance",
+        "description": "Covers ongoing issue triage, CI infrastructure, and schema/API compatibility fixes across VeriKit modules.",
+        "amount": 250,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": [
+          "paypal",
+          "solana-usdc"
+        ]
+      }
+    ]
+  }
+}
